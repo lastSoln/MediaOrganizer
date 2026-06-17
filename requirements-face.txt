@@ -1,0 +1,7 @@
+deepface
+opencv-python<4.13
+scikit-learn
+pillow
+pillow-heif
+tf-keras
+numpy<2
